@@ -1,0 +1,22 @@
+node_modules/
+dist/
+data/
+.env
+*.db
+*.db-wal
+*.db-shm
+
+# Frontend
+agentshield/.next/
+agentshield/node_modules/
+agentshield/.env.local
+
+# Backend
+agentshield/backend/node_modules/
+agentshield/backend/dist/
+agentshield/backend/data/
+agentshield/backend/.env
+
+# Misc
+*.log
+.DS_Store
